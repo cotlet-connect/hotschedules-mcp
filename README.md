@@ -113,6 +113,78 @@ python3 hotschedules_agent.py tools     # list Cotlet.dev tools
 python3 hotschedules_agent.py serve     # start the stdio MCP server (same as no argument)
 ```
 
+## What you can ask your AI to do in HotSchedules
+
+These are real jobs HotSchedules users asked about. Cotlet lets ChatGPT, Claude or any MCP client do them in your own signed-in HotSchedules account.
+
+### Schedule and open shifts
+
+#### Can ChatGPT or Claude apply a schedule template for next week in HotSchedules and show what is still open?
+
+Partly. HotSchedules applies saved templates on its own from Scheduling. With Cotlet, your agent applies the template to next week in your signed-in account, then lists the shifts still open and people over your hours limit. Nothing is applied until you say yes.
+
+Ask your agent: "Apply my Weekend template to next week in HotSchedules, then list the open shifts and the people over 38 hours."
+
+#### Can ChatGPT or Claude fill open shifts in HotSchedules with Auto Scheduling?
+
+Partly. HotSchedules has Auto Scheduling on its own. With Cotlet, your agent runs it for the roles you name in your signed-in account and lists what it filled and what is still open. Nothing is published until you say yes.
+
+Ask your agent: "Run Auto Schedule in HotSchedules for next week for servers and bartenders, show what it filled and what is still open, and do not publish."
+
+#### Can ChatGPT or Claude remind the team of tomorrow's shifts in HotSchedules?
+
+Yes. With Cotlet, your agent reads tomorrow's schedule in your signed-in HotSchedules account and drafts a message for each person scheduled. It sends them from the Scheduling tab. Nothing is sent until you say yes to the text.
+
+Ask your agent: "Read tomorrow's HotSchedules schedule and draft a short reminder for each person scheduled. Show me the text before you send."
+
+As an API endpoint: Yes. Save the tomorrow's-shifts read as an endpoint in Cotlet and call it every afternoon from n8n, Make or Zapier.
+
+#### Can ChatGPT or Claude check that a new hire is entered correctly in HotSchedules and my POS?
+
+Partly. With Cotlet, your agent reads the employee list in your signed-in HotSchedules account and compares it with the list you paste from your POS. It lists people missing, with the wrong job code or on the wrong schedule. It only reads.
+
+Ask your agent: "Compare the HotSchedules employee list with the list I paste from my POS and list people missing, with the wrong job code, or on the wrong schedule."
+
+As an API endpoint: Yes. Save the comparison as an endpoint in Cotlet that takes your POS list and returns the mismatches as JSON, and call it from n8n or Make.
+
+### Requests and swaps
+
+#### Can ChatGPT or Claude list pending time off, shift swaps and availability changes in HotSchedules?
+
+Yes. With Cotlet, your agent opens Time Off and Requests in your signed-in HotSchedules account and lists every pending item with who it affects and any conflict. Nothing is approved until you say yes.
+
+Ask your agent: "List all pending HotSchedules time off requests, shift swaps and availability changes, with who it affects and any conflict. Approve nothing yet."
+
+As an API endpoint: Yes. Save the list as an endpoint in Cotlet and call it every morning from n8n, Make or Zapier to get the day's requests by email.
+
+### Labor and payroll
+
+#### Can ChatGPT or Claude compare labor against budget per location in HotSchedules?
+
+Yes. With Cotlet, your agent opens the Labor and Sales Reports in your signed-in HotSchedules account and lists labor dollars and labor percent per location against budget and forecast. It flags locations over budget. It only reads.
+
+Ask your agent: "Pull this week's HotSchedules labor dollars and labor percent per location against the budget and forecast, and flag locations over budget."
+
+As an API endpoint: Yes. Save the weekly comparison as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier to add it to Google Sheets.
+
+#### Can ChatGPT or Claude check HotSchedules hours and overtime before payroll?
+
+Yes. HotSchedules generates payroll exports from Time and Attendance. With Cotlet, your agent runs the export for the last pay period in your signed-in account and lists employees with overtime or missing clock outs. It only reads.
+
+Ask your agent: "Export the HotSchedules payroll report for the last pay period and list employees with overtime or missing clock outs."
+
+As an API endpoint: Yes. Save the check as an endpoint in Cotlet that returns hours, overtime and missing clock outs as JSON, and call it from n8n or Make before each payroll.
+
+### Logbook
+
+#### Can ChatGPT or Claude summarize my weekly Logbook entries and open ToDos in HotSchedules?
+
+Yes. With Cotlet, your agent reads the Store Logs and ToDos in your signed-in HotSchedules Logbook, groups the week's entries by day and lists what is still not done. It only reads.
+
+Ask your agent: "Summarize this week's HotSchedules Logbook entries and open ToDos for my store, grouped by day, and list what is still not done."
+
+As an API endpoint: Yes. Save the summary as an endpoint in Cotlet and call it every Friday from n8n, Make or Zapier to send it to your inbox.
+
 ## Questions from HotSchedules users
 
 **Does HotSchedules have an API?**
