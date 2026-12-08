@@ -121,13 +121,13 @@ These are real jobs HotSchedules users asked about. Cotlet lets ChatGPT, Claude 
 
 #### Can ChatGPT or Claude apply a schedule template for next week in HotSchedules and show what is still open?
 
-Partly. HotSchedules applies saved templates on its own from Scheduling. With Cotlet, your agent applies the template to next week in your signed-in account, then lists the shifts still open and people over your hours limit. Nothing is applied until you say yes.
+Yes. HotSchedules applies saved templates on its own from Scheduling. With Cotlet, an automation applies the template to next week in your signed-in account every week in the cloud, then lists the shifts still open and people over your hours limit. Nothing is applied until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Apply my Weekend template to next week in HotSchedules, then list the open shifts and the people over 38 hours."
 
 #### Can ChatGPT or Claude fill open shifts in HotSchedules with Auto Scheduling?
 
-Partly. HotSchedules has Auto Scheduling on its own. With Cotlet, your agent runs it for the roles you name in your signed-in account and lists what it filled and what is still open. Nothing is published until you say yes.
+Yes. HotSchedules has Auto Scheduling on its own. With Cotlet, an automation runs it every day in the cloud for the roles you name in your signed-in account, publishes the filled shifts and lists what is still open. Nothing is published until you say yes to the rule once. After that it runs on its own, with your computer off.
 
 Ask your agent: "Run Auto Schedule in HotSchedules for next week for servers and bartenders, show what it filled and what is still open, and do not publish."
 
