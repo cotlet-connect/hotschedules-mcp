@@ -141,7 +141,7 @@ As an API endpoint: Yes. Save the tomorrow's-shifts read as an endpoint in Cotle
 
 #### Can ChatGPT or Claude check that a new hire is entered correctly in HotSchedules and my POS?
 
-Partly. With Cotlet, your agent reads the employee list in your signed-in HotSchedules account and compares it with the list you paste from your POS. It lists people missing, with the wrong job code or on the wrong schedule. It only reads.
+Yes. With Cotlet, your agent reads the employee list in your signed-in HotSchedules account and compares it with the list you paste from your POS, or with the POS itself if you are signed in to it. It returns a table of people missing, with the wrong job code or on the wrong schedule. It only reads.
 
 Ask your agent: "Compare the HotSchedules employee list with the list I paste from my POS and list people missing, with the wrong job code, or on the wrong schedule."
 
